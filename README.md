@@ -4,11 +4,14 @@
 ![Redirection (3XX)](https://img.shields.io/badge/Redirection%20(3XX)-yellow?style=flat-square)
 ![Client Error (4XX)](https://img.shields.io/badge/Client%20Error%20(4XX)-orange?style=flat-square)
 ![Server Error (5XX)](https://img.shields.io/badge/Server%20Error%20(5XX)-red?style=flat-square)
-# Welcome to HTTP-Status-Code-Guide 
+![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
+A categorized reference to HTTP response status codes, grouped by informational, success, redirection, client-error, and server-error responses.
+# HTTP Status Code Guide 
 
 This repository provides a comprehensive list of HTTP status codes along with their categories and descriptions.
 
-# HTTP Status Code Definitions
+## HTTP Status Code Definitions
 
 HTTP status codes are standard response codes given by web servers on the internet. They communicate the status of the HTTP request made by a client, such as a web browser or an API consumer. These status codes are three-digit numbers grouped into different categories, each representing a specific outcome of the request-response cycle. They provide valuable information about whether a request was successful, encountered an error, or requires further action.
 
